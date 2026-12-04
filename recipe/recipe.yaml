@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.13.12"
+  version: "0.13.13"
   python_check_max: "3.15"
   cargo_wrapper: cargo-auditable-wrapper.${{ "bat" if win else "sh" }}
 
@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/u/uv-build/uv_build-${{ version }}.tar.gz
-  sha256: e49c62d40e3294c23e26ba88311d961c1043a5437cd8bf55a152f2c2925bf0ab
+  sha256: 4336d47a34f6162f907af241091bbb3b38db7d612436b861de5c931ad9727838
 
 build:
   number: 0
